@@ -1,11 +1,17 @@
-const CACHE_NAME = 'ielts-90day-pwa-v2';
+const CACHE_NAME = 'ielts-90day-pwa-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './icon.svg',
   './words/manifest.json',
-  './words/day01.json'
+  './words/day01.json',
+  './words/day02.json',
+  './words/day03.json',
+  './words/day04.json',
+  './words/day05.json',
+  './words/day06.json',
+  './words/day07.json'
 ];
 
 self.addEventListener('install', (event) => {
@@ -28,7 +34,6 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for JSON word packs so new uploads sync immediately, fallback to cache offline
   if (url.pathname.endsWith('.json')) {
     event.respondWith(
       fetch(req)
@@ -44,7 +49,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-first for app shell
   event.respondWith(
     caches.match(req).then((cached) => {
       if (cached) return cached;

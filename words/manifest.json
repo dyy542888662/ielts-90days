@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.20-v2",
+  "version": "2026.12.20-week1",
   "totalDays": 90,
   "days": [
     {
@@ -15,7 +15,7 @@
       "phase": 1,
       "topic": "Technology & AI",
       "file": "words/day02.json",
-      "available": false,
+      "available": true,
       "count": 60
     },
     {
@@ -23,7 +23,7 @@
       "phase": 1,
       "topic": "Environment & Climate",
       "file": "words/day03.json",
-      "available": false,
+      "available": true,
       "count": 60
     },
     {
@@ -31,7 +31,7 @@
       "phase": 1,
       "topic": "Health & Medicine",
       "file": "words/day04.json",
-      "available": false,
+      "available": true,
       "count": 60
     },
     {
@@ -39,7 +39,7 @@
       "phase": 1,
       "topic": "Work & Career",
       "file": "words/day05.json",
-      "available": false,
+      "available": true,
       "count": 60
     },
     {
@@ -47,7 +47,7 @@
       "phase": 1,
       "topic": "Media & Information",
       "file": "words/day06.json",
-      "available": false,
+      "available": true,
       "count": 60
     },
     {
@@ -55,7 +55,7 @@
       "phase": 1,
       "topic": "Society & Demographics",
       "file": "words/day07.json",
-      "available": false,
+      "available": true,
       "count": 60
     },
     {
