@@ -1,0 +1,19 @@
+{
+  "name": "雅思 90 天记忆曲线词卡",
+  "short_name": "雅思90天",
+  "description": "纯离线雅思 6.5-7.0 90 天词卡：Anki SM-2 曲线、听力听写、同义替换、通勤磨耳朵与词根记忆法",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

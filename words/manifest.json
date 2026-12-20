@@ -1,0 +1,726 @@
+{
+  "version": "2026.12.20-v1",
+  "totalDays": 90,
+  "days": [
+    {
+      "day": 1,
+      "phase": 1,
+      "topic": "Education & Academic Life",
+      "file": "words/day01.json",
+      "available": true,
+      "count": 60
+    },
+    {
+      "day": 2,
+      "phase": 1,
+      "topic": "Technology & AI",
+      "file": "words/day02.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 3,
+      "phase": 1,
+      "topic": "Environment & Climate",
+      "file": "words/day03.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 4,
+      "phase": 1,
+      "topic": "Health & Medicine",
+      "file": "words/day04.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 5,
+      "phase": 1,
+      "topic": "Work & Career",
+      "file": "words/day05.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 6,
+      "phase": 1,
+      "topic": "Media & Information",
+      "file": "words/day06.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 7,
+      "phase": 1,
+      "topic": "Society & Demographics",
+      "file": "words/day07.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 8,
+      "phase": 1,
+      "topic": "Urbanization & Housing",
+      "file": "words/day08.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 9,
+      "phase": 1,
+      "topic": "Transport & Infrastructure",
+      "file": "words/day09.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 10,
+      "phase": 1,
+      "topic": "Economy & Finance",
+      "file": "words/day10.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 11,
+      "phase": 1,
+      "topic": "Government & Policy",
+      "file": "words/day11.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 12,
+      "phase": 1,
+      "topic": "Law & Crime",
+      "file": "words/day12.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 13,
+      "phase": 1,
+      "topic": "Culture & Tradition",
+      "file": "words/day13.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 14,
+      "phase": 1,
+      "topic": "Globalisation & Trade",
+      "file": "words/day14.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 15,
+      "phase": 1,
+      "topic": "Science & Research",
+      "file": "words/day15.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 16,
+      "phase": 1,
+      "topic": "Psychology & Behavior",
+      "file": "words/day16.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 17,
+      "phase": 1,
+      "topic": "Family & Relationships",
+      "file": "words/day17.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 18,
+      "phase": 1,
+      "topic": "Food & Nutrition",
+      "file": "words/day18.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 19,
+      "phase": 1,
+      "topic": "Energy & Resources",
+      "file": "words/day19.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 20,
+      "phase": 1,
+      "topic": "Tourism & Travel",
+      "file": "words/day20.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 21,
+      "phase": 1,
+      "topic": "Arts & Architecture",
+      "file": "words/day21.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 22,
+      "phase": 1,
+      "topic": "Sports & Wellbeing",
+      "file": "words/day22.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 23,
+      "phase": 1,
+      "topic": "Communication & Language",
+      "file": "words/day23.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 24,
+      "phase": 1,
+      "topic": "Consumerism & Retail",
+      "file": "words/day24.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 25,
+      "phase": 1,
+      "topic": "Agriculture & Ecology",
+      "file": "words/day25.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 26,
+      "phase": 1,
+      "topic": "History & Heritage",
+      "file": "words/day26.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 27,
+      "phase": 1,
+      "topic": "Ethics & Responsibility",
+      "file": "words/day27.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 28,
+      "phase": 1,
+      "topic": "Innovation & Startups",
+      "file": "words/day28.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 29,
+      "phase": 1,
+      "topic": "Education Systems Review",
+      "file": "words/day29.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 30,
+      "phase": 1,
+      "topic": "Phase 1 Consolidation",
+      "file": "words/day30.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 31,
+      "phase": 2,
+      "topic": "Marine & Wildlife Biology",
+      "file": "words/day31.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 32,
+      "phase": 2,
+      "topic": "Geology & Natural Disasters",
+      "file": "words/day32.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 33,
+      "phase": 2,
+      "topic": "Astronomy & Space",
+      "file": "words/day33.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 34,
+      "phase": 2,
+      "topic": "Neuroscience & Cognition",
+      "file": "words/day34.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 35,
+      "phase": 2,
+      "topic": "Public Health & Epidemics",
+      "file": "words/day35.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 36,
+      "phase": 2,
+      "topic": "Genetics & Biotech",
+      "file": "words/day36.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 37,
+      "phase": 2,
+      "topic": "Renewable Engineering",
+      "file": "words/day37.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 38,
+      "phase": 2,
+      "topic": "Materials & Manufacturing",
+      "file": "words/day38.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 39,
+      "phase": 2,
+      "topic": "Digital Privacy & Security",
+      "file": "words/day39.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 40,
+      "phase": 2,
+      "topic": "Algorithms & Automation",
+      "file": "words/day40.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 41,
+      "phase": 2,
+      "topic": "Macroeconomics & Inflation",
+      "file": "words/day41.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 42,
+      "phase": 2,
+      "topic": "Labor Markets & Gig Economy",
+      "file": "words/day42.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 43,
+      "phase": 2,
+      "topic": "Urban Planning & Smart Cities",
+      "file": "words/day43.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 44,
+      "phase": 2,
+      "topic": "Architecture & Heritage",
+      "file": "words/day44.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 45,
+      "phase": 2,
+      "topic": "Anthropology & Archaeology",
+      "file": "words/day45.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 46,
+      "phase": 2,
+      "topic": "Linguistics & Literacy",
+      "file": "words/day46.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 47,
+      "phase": 2,
+      "topic": "Child Development",
+      "file": "words/day47.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 48,
+      "phase": 2,
+      "topic": "Aging Population & Welfare",
+      "file": "words/day48.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 49,
+      "phase": 2,
+      "topic": "Criminology & Justice",
+      "file": "words/day49.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 50,
+      "phase": 2,
+      "topic": "International Relations",
+      "file": "words/day50.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 51,
+      "phase": 2,
+      "topic": "Journalism & Misinformation",
+      "file": "words/day51.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 52,
+      "phase": 2,
+      "topic": "Advertising & Persuasion",
+      "file": "words/day52.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 53,
+      "phase": 2,
+      "topic": "Cinema, Music & Literature",
+      "file": "words/day53.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 54,
+      "phase": 2,
+      "topic": "Museums & Conservation",
+      "file": "words/day54.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 55,
+      "phase": 2,
+      "topic": "Water & Waste Management",
+      "file": "words/day55.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 56,
+      "phase": 2,
+      "topic": "Biodiversity & Forestry",
+      "file": "words/day56.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 57,
+      "phase": 2,
+      "topic": "Climate Policy & Carbon",
+      "file": "words/day57.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 58,
+      "phase": 2,
+      "topic": "Aviation & Maritime",
+      "file": "words/day58.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 59,
+      "phase": 2,
+      "topic": "Academic Research Methods",
+      "file": "words/day59.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 60,
+      "phase": 2,
+      "topic": "Phase 2 Consolidation",
+      "file": "words/day60.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 61,
+      "phase": 3,
+      "topic": "Cause & Effect Verbs",
+      "file": "words/day61.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 62,
+      "phase": 3,
+      "topic": "Contrast & Concession",
+      "file": "words/day62.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 63,
+      "phase": 3,
+      "topic": "Trend & Data Description",
+      "file": "words/day63.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 64,
+      "phase": 3,
+      "topic": "Argument & Evidence",
+      "file": "words/day64.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 65,
+      "phase": 3,
+      "topic": "Problem & Solution Collocations",
+      "file": "words/day65.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 66,
+      "phase": 3,
+      "topic": "Degree & Hedging Modifiers",
+      "file": "words/day66.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 67,
+      "phase": 3,
+      "topic": "Abstract Nouns in Writing",
+      "file": "words/day67.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 68,
+      "phase": 3,
+      "topic": "Academic Adjectives I",
+      "file": "words/day68.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 69,
+      "phase": 3,
+      "topic": "Academic Adjectives II",
+      "file": "words/day69.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 70,
+      "phase": 3,
+      "topic": "Formal Phrasal Replacements",
+      "file": "words/day70.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 71,
+      "phase": 3,
+      "topic": "Listening Section 1-2 Traps",
+      "file": "words/day71.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 72,
+      "phase": 3,
+      "topic": "Listening Section 3 Academic",
+      "file": "words/day72.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 73,
+      "phase": 3,
+      "topic": "Listening Section 4 Lectures",
+      "file": "words/day73.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 74,
+      "phase": 3,
+      "topic": "Reading True/False/NG Cues",
+      "file": "words/day74.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 75,
+      "phase": 3,
+      "topic": "Reading Paraphrase Pairs I",
+      "file": "words/day75.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 76,
+      "phase": 3,
+      "topic": "Reading Paraphrase Pairs II",
+      "file": "words/day76.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 77,
+      "phase": 3,
+      "topic": "Speaking Part 1-2 Fluency",
+      "file": "words/day77.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 78,
+      "phase": 3,
+      "topic": "Speaking Part 3 Abstract",
+      "file": "words/day78.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 79,
+      "phase": 3,
+      "topic": "Task 1 Charts & Processes",
+      "file": "words/day79.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 80,
+      "phase": 3,
+      "topic": "Task 1 Maps & Comparisons",
+      "file": "words/day80.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 81,
+      "phase": 3,
+      "topic": "Task 2 Opinion & Discussion",
+      "file": "words/day81.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 82,
+      "phase": 3,
+      "topic": "Task 2 Advantages & Problems",
+      "file": "words/day82.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 83,
+      "phase": 3,
+      "topic": "High-Frequency Confusables I",
+      "file": "words/day83.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 84,
+      "phase": 3,
+      "topic": "High-Frequency Confusables II",
+      "file": "words/day84.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 85,
+      "phase": 3,
+      "topic": "Spelling Trap Marathon I",
+      "file": "words/day85.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 86,
+      "phase": 3,
+      "topic": "Spelling Trap Marathon II",
+      "file": "words/day86.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 87,
+      "phase": 3,
+      "topic": "Weak-Word Intensive I",
+      "file": "words/day87.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 88,
+      "phase": 3,
+      "topic": "Weak-Word Intensive II",
+      "file": "words/day88.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 89,
+      "phase": 3,
+      "topic": "Full Mock Vocabulary Sprint",
+      "file": "words/day89.json",
+      "available": false,
+      "count": 60
+    },
+    {
+      "day": 90,
+      "phase": 3,
+      "topic": "Day 90 Final Review",
+      "file": "words/day90.json",
+      "available": false,
+      "count": 60
+    }
+  ]
+}
