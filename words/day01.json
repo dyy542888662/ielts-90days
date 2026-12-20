@@ -11,7 +11,9 @@
     "family": "extracurricular(课外的) / current(当前的) / concur(同意)",
     "colloc": "national curriculum；integrate ... into the curriculum",
     "example": "Schools should integrate practical life skills into the national curriculum.",
-    "day": 1
+    "day": 1,
+    "collocZh": "国家课程体系；将……融入课程体系",
+    "exampleZh": "学校应当将实用生活技能融入国家课程体系。"
   },
   {
     "id": 2,
@@ -25,7 +27,9 @@
     "family": "复数 syllabuses 或 syllabi",
     "colloc": "follow a syllabus；course syllabus",
     "example": "The course syllabus outlines all required readings and assessment dates.",
-    "day": 1
+    "day": 1,
+    "collocZh": "遵循教学大纲；课程大纲",
+    "exampleZh": "这份课程大纲列出了所有必读书目和考核日期。"
   },
   {
     "id": 3,
@@ -39,7 +43,9 @@
     "family": "pedagogical(教学法的) / pediatrician(儿科医生)",
     "colloc": "innovative pedagogy；traditional pedagogy",
     "example": "Digital tools have transformed traditional pedagogy in higher education.",
-    "day": 1
+    "day": 1,
+    "collocZh": "创新教学法；传统教学法",
+    "exampleZh": "数字化工具已经改变了高等教育中的传统教学法。"
   },
   {
     "id": 4,
@@ -53,7 +59,9 @@
     "family": "literate(有文化的) / illiterate(文盲的) / literature(文学)",
     "colloc": "digital literacy（数字素养）；financial literacy（财商）",
     "example": "Promoting digital literacy is essential for young learners today.",
-    "day": 1
+    "day": 1,
+    "collocZh": "数字素养；金融素养（财商）",
+    "exampleZh": "在当今社会，提升年轻学习者的数字素养至关重要。"
   },
   {
     "id": 5,
@@ -67,7 +75,9 @@
     "family": "compel(强迫) / impulse(冲动) / pulse(脉搏)",
     "colloc": "compulsory education；compulsory subject",
     "example": "Physical education should remain a compulsory part of schooling.",
-    "day": 1
+    "day": 1,
+    "collocZh": "义务教育；必修科目",
+    "exampleZh": "体育应当继续作为学校教育的必修部分。"
   },
   {
     "id": 6,
@@ -81,7 +91,9 @@
     "family": "vocation(职业) / advocate(倡导) / vocal(声音的)",
     "colloc": "vocational training；vocational qualifications",
     "example": "Vocational training offers a practical alternative to university degrees.",
-    "day": 1
+    "day": 1,
+    "collocZh": "职业培训；职业资格证书",
+    "exampleZh": "职业培训为大学学位提供了一种务实的替代选择。"
   },
   {
     "id": 7,
@@ -95,7 +107,9 @@
     "family": "tutor(导师) / tutorial(辅导课) / intuition(直觉)",
     "colloc": "tuition fees；private tuition",
     "example": "Rising tuition fees prevent many students from attending top universities.",
-    "day": 1
+    "day": 1,
+    "collocZh": "学费；私人辅导",
+    "exampleZh": "不断上涨的学费阻碍了许多学生进入顶尖大学。"
   },
   {
     "id": 8,
@@ -109,7 +123,9 @@
     "family": "disciplinary(学科的/纪律的) / interdisciplinary(跨学科的)",
     "colloc": "academic discipline；self-discipline",
     "example": "Online learning requires a high level of self-discipline.",
-    "day": 1
+    "day": 1,
+    "collocZh": "学术学科；自律",
+    "exampleZh": "在线学习需要高度的自律。"
   },
   {
     "id": 9,
@@ -123,7 +139,9 @@
     "family": "foster care(寄养) / 同义 cultivate, nurture",
     "colloc": "foster creativity；foster critical thinking",
     "example": "Group projects help foster collaboration and communication skills.",
-    "day": 1
+    "day": 1,
+    "collocZh": "培养创造力；培养批判性思维",
+    "exampleZh": "小组项目有助于培养协作与沟通能力。"
   },
   {
     "id": 10,
@@ -137,7 +155,9 @@
     "family": "acquisition(习得/收购) / require(要求) / inquire(询问)",
     "colloc": "acquire knowledge；acquire practical skills",
     "example": "Students acquire language skills more effectively through immersion.",
-    "day": 1
+    "day": 1,
+    "collocZh": "获取知识；习得实用技能",
+    "exampleZh": "学生通过沉浸式环境能够更高效地习得语言技能。"
   },
   {
     "id": 11,
@@ -151,7 +171,9 @@
     "family": "assessment(评估) / session(会议/学期)",
     "colloc": "assess performance；continuously assess",
     "example": "Exams alone cannot accurately assess a student's overall ability.",
-    "day": 1
+    "day": 1,
+    "collocZh": "评估表现；持续评估",
+    "exampleZh": "仅靠考试无法准确评估学生的综合能力。"
   },
   {
     "id": 12,
@@ -165,7 +187,9 @@
     "family": "enrolment / enrollment(入学人数)",
     "colloc": "enrol in a course；university enrolment",
     "example": "More adults are choosing to enrol in part-time online courses.",
-    "day": 1
+    "day": 1,
+    "collocZh": "报名参加课程；大学入学注册",
+    "exampleZh": "越来越多成年人选择报名参加兼职在线课程。"
   },
   {
     "id": 13,
@@ -179,7 +203,9 @@
     "family": "动词短语 drop out of school",
     "colloc": "dropout rate（辍学率）；school dropout",
     "example": "Financial support can significantly reduce the university dropout rate.",
-    "day": 1
+    "day": 1,
+    "collocZh": "辍学率；辍学者",
+    "exampleZh": "经济资助能够显著降低大学的辍学率。"
   },
   {
     "id": 14,
@@ -193,7 +219,9 @@
     "family": "autonomy(自主权) / automatic(自动的)",
     "colloc": "autonomous learning；autonomous learner",
     "example": "University education expects students to become autonomous learners.",
-    "day": 1
+    "day": 1,
+    "collocZh": "自主学习；自主学习者",
+    "exampleZh": "大学教育期望学生成长为自主学习者。"
   },
   {
     "id": 15,
@@ -207,7 +235,9 @@
     "family": "comprehend(理解) / comprehension(理解力)",
     "colloc": "comprehensive assessment；comprehensive understanding",
     "example": "A comprehensive assessment combines coursework with final exams.",
-    "day": 1
+    "day": 1,
+    "collocZh": "综合评估；全面理解",
+    "exampleZh": "综合评估将平时课程作业与期末考试结合起来。"
   },
   {
     "id": 16,
@@ -220,8 +250,10 @@
     "mnemonic": "教授在讲台上念讲稿的大课",
     "family": "lecturer(讲师) / select(挑选) / collect(收集)",
     "colloc": "attend a lecture（听力高频）",
-    "example": "",
-    "day": 1
+    "example": "First-year students are required to attend a weekly lecture on research ethics.",
+    "day": 1,
+    "collocZh": "听讲座 / 上大课（听力高频）",
+    "exampleZh": "大一新生每周都必须参加一场关于科研伦理的讲座。"
   },
   {
     "id": 17,
@@ -234,8 +266,10 @@
     "mnemonic": "播撒思想种子、小班互相碰撞讨论的课",
     "family": "disseminate(传播)",
     "colloc": "participate in a seminar",
-    "example": "",
-    "day": 1
+    "example": "Students are encouraged to voice their own opinions during the seminar.",
+    "day": 1,
+    "collocZh": "参加研讨课",
+    "exampleZh": "学校鼓励学生在研讨课上发表自己的观点。"
   },
   {
     "id": 18,
@@ -248,8 +282,10 @@
     "mnemonic": "比 seminar 更小，侧重导师一对一/小组辅导",
     "family": "tutor(导师) / tuition(学费)",
     "colloc": "one-to-one tutorial",
-    "example": "",
-    "day": 1
+    "example": "Each undergraduate has a fortnightly one-to-one tutorial to review their essays.",
+    "day": 1,
+    "collocZh": "一对一导师辅导课",
+    "exampleZh": "每位本科生每两周都有一次一对一辅导课，用来复盘论文。"
   },
   {
     "id": 19,
@@ -262,8 +298,10 @@
     "mnemonic": "老师画个标记指派给你的任务",
     "family": "assign(分配) / signature(签名)",
     "colloc": "submit an assignment / ≈ coursework",
-    "example": "",
-    "day": 1
+    "example": "Late submission of an assignment will result in a penalty unless approved in advance.",
+    "day": 1,
+    "collocZh": "提交作业（近义：coursework 平时作业）",
+    "exampleZh": "除非提前获批，否则迟交作业将会被扣分。"
   },
   {
     "id": 20,
@@ -276,8 +314,10 @@
     "mnemonic": "把论点严密连接起来的长篇学位论文",
     "family": "assert(断言) / insert(插入)",
     "colloc": "write a dissertation / ≈ thesis",
-    "example": "",
-    "day": 1
+    "example": "She spent six months collecting clinical data for her master's dissertation.",
+    "day": 1,
+    "collocZh": "撰写学位论文（近义：thesis）",
+    "exampleZh": "她花了六个月为硕士学位论文收集临床数据。"
   },
   {
     "id": 21,
@@ -290,8 +330,10 @@
     "mnemonic": "易混避坑：facility 指“设施”，faculty 指“院系/教职员工”",
     "family": "易混 facility(设施)",
     "colloc": "faculty members / ≈ department",
-    "example": "",
-    "day": 1
+    "example": "The medical faculty has recently upgraded its simulation training centre.",
+    "day": 1,
+    "collocZh": "院系教职员工（近义：department 学院/系）",
+    "exampleZh": "医学院最近升级了它的模拟培训中心。"
   },
   {
     "id": 22,
@@ -304,8 +346,10 @@
     "mnemonic": "还在学位阶梯之下、尚未拿到本科学位的人",
     "family": "graduate(毕业) / gradual(逐渐的)",
     "colloc": "undergraduate degree",
-    "example": "",
-    "day": 1
+    "example": "An undergraduate degree in Britain typically takes three years to complete.",
+    "day": 1,
+    "collocZh": "本科学位",
+    "exampleZh": "在英国，完成一个本科学位通常需要三年时间。"
   },
   {
     "id": 23,
@@ -318,8 +362,10 @@
     "mnemonic": "本科毕业之后继续深造的人",
     "family": "postpone(推迟) / postwar(战后)",
     "colloc": "postgraduate research",
-    "example": "",
-    "day": 1
+    "example": "Many graduates pursue postgraduate research to specialize in a narrow field.",
+    "day": 1,
+    "collocZh": "研究生阶段研究",
+    "exampleZh": "许多毕业生攻读研究生以专攻某一细分领域。"
   },
   {
     "id": 24,
@@ -332,8 +378,10 @@
     "mnemonic": "正课跑道之外的拓展活动",
     "family": "curriculum(课程体系)",
     "colloc": "extracurricular activities",
-    "example": "",
-    "day": 1
+    "example": "Extracurricular activities help teenagers develop teamwork and resilience.",
+    "day": 1,
+    "collocZh": "课外活动",
+    "exampleZh": "课外活动有助于青少年培养团队合作精神与抗压能力。"
   },
   {
     "id": 25,
@@ -346,8 +394,10 @@
     "mnemonic": "师生互相产生动作反馈的",
     "family": "interaction(互动) / interact(交流)",
     "colloc": "interactive learning / ≈ engaging",
-    "example": "",
-    "day": 1
+    "example": "Interactive learning platforms keep students far more engaged than static textbooks.",
+    "day": 1,
+    "collocZh": "互动式学习（近义：engaging 引人入胜的）",
+    "exampleZh": "互动式学习平台比静态课本更能让学生保持专注。"
   },
   {
     "id": 26,
@@ -360,8 +410,10 @@
     "mnemonic": "像走死路线一样机械重复背诵",
     "family": "by rote(靠死记硬背)",
     "colloc": "rote learning / rote memorization",
-    "example": "",
-    "day": 1
+    "example": "Over-reliance on rote learning often stifles students' creativity.",
+    "day": 1,
+    "collocZh": "死记硬背 / 机械记忆",
+    "exampleZh": "过度依赖死记硬背往往会扼杀学生的创造力。"
   },
   {
     "id": 27,
@@ -374,8 +426,10 @@
     "mnemonic": "把学过的东西牢牢握在脑子里不散掉",
     "family": "retain(保留) / contain(包含) / maintain(维持)",
     "colloc": "knowledge retention / memory recall",
-    "example": "",
-    "day": 1
+    "example": "Spaced repetition dramatically improves long-term knowledge retention.",
+    "day": 1,
+    "collocZh": "知识留存 / 记忆保持",
+    "exampleZh": "间隔重复能大幅提升长期知识留存率。"
   },
   {
     "id": 28,
@@ -388,8 +442,10 @@
     "mnemonic": "把文章意思全部抓进脑子里→理解力",
     "family": "comprehensive(全面的) / comprehend(理解)",
     "colloc": "reading comprehension / ≈ understanding",
-    "example": "",
-    "day": 1
+    "example": "Vocabulary depth is one of the strongest predictors of reading comprehension.",
+    "day": 1,
+    "collocZh": "阅读理解（近义：understanding 理解）",
+    "exampleZh": "词汇深度是预测阅读理解能力最强的指标之一。"
   },
   {
     "id": 29,
@@ -402,8 +458,10 @@
     "mnemonic": "一直往前做到极熟练的水平",
     "family": "proficient(熟练的) / efficient(高效的)",
     "colloc": "language proficiency / ≈ competence",
-    "example": "",
-    "day": 1
+    "example": "Applicants must demonstrate a high level of English proficiency.",
+    "day": 1,
+    "collocZh": "语言熟练度（近义：competence 能力）",
+    "exampleZh": "申请者必须证明自己具备较高的英语熟练度。"
   },
   {
     "id": 30,
@@ -416,8 +474,10 @@
     "mnemonic": "易混避坑：aptitude(天赋) vs attitude(态度) vs altitude(海拔)",
     "family": "adapt(适应) / apt(恰当的)",
     "colloc": "academic aptitude / ≈ talent, flair",
-    "example": "",
-    "day": 1
+    "example": "Standardized tests do not always reflect a child's true aptitude for science.",
+    "day": 1,
+    "collocZh": "学术天赋（近义：talent, flair 天赋）",
+    "exampleZh": "标准化考试并不总能反映孩子在科学方面的真正天赋。"
   },
   {
     "id": 31,
@@ -430,8 +490,10 @@
     "mnemonic": "用来判断好坏的尺子；单数 -on，复数 -a",
     "family": "critical(批判的/关键的) / criticize(批评)",
     "colloc": "assessment criteria / ≈ standard",
-    "example": "",
-    "day": 1
+    "example": "Essays are graded against four clear assessment criteria.",
+    "day": 1,
+    "collocZh": "评估标准（复数 criteria，近义：standard）",
+    "exampleZh": "论文按照四项明确的评估标准进行评分。"
   },
   {
     "id": 32,
@@ -444,8 +506,10 @@
     "mnemonic": "测量员刻在石基上的水平线标杆",
     "family": "benchmarking(对标评估)",
     "colloc": "set a benchmark / ≈ yardstick",
-    "example": "",
-    "day": 1
+    "example": "This study sets a new benchmark for evaluating clinical training programmes.",
+    "day": 1,
+    "collocZh": "设定基准 / 标杆（近义：yardstick）",
+    "exampleZh": "这项研究为评估临床培训项目树立了新的标杆。"
   },
   {
     "id": 33,
@@ -458,8 +522,10 @@
     "mnemonic": "把真实价值评出来",
     "family": "evaluation(评估) / valuable(有价值的)",
     "colloc": "evaluate effectiveness / ≈ assess",
-    "example": "",
-    "day": 1
+    "example": "Schools regularly evaluate the effectiveness of new teaching methods.",
+    "day": 1,
+    "collocZh": "评估有效性（近义：assess 评估）",
+    "exampleZh": "学校会定期评估新教学方法的有效性。"
   },
   {
     "id": 34,
@@ -472,8 +538,10 @@
     "mnemonic": "偷走别人思想孩子的学术红线",
     "family": "plagiarize(抄袭)",
     "colloc": "avoid plagiarism / academic dishonesty",
-    "example": "",
-    "day": 1
+    "example": "Universities use specialized software to detect plagiarism in student papers.",
+    "day": 1,
+    "collocZh": "避免抄袭 / 学术不端",
+    "exampleZh": "大学使用专门软件来检测学生论文中的抄袭行为。"
   },
   {
     "id": 35,
@@ -486,8 +554,10 @@
     "mnemonic": "把前人的论文“唤出来”作证",
     "family": "cite(引用) / recite(背诵)",
     "colloc": "proper citation / ≈ reference",
-    "example": "",
-    "day": 1
+    "example": "Every statistical claim in an academic essay requires proper citation.",
+    "day": 1,
+    "collocZh": "规范引用（近义：reference 参考文献）",
+    "exampleZh": "学术论文中的每一项统计论断都需要规范引用来源。"
   },
   {
     "id": 36,
@@ -500,8 +570,10 @@
     "mnemonic": "垫在正式论点下面、待实验验证的假说",
     "family": "hypothetical(假设的) / 复数 hypotheses",
     "colloc": "test a hypothesis / ≈ assumption",
-    "example": "",
-    "day": 1
+    "example": "The researchers designed a controlled trial to test their hypothesis.",
+    "day": 1,
+    "collocZh": "检验假设（近义：assumption 假定）",
+    "exampleZh": "研究人员设计了一项对照试验来检验他们的假设。"
   },
   {
     "id": 37,
@@ -514,8 +586,10 @@
     "mnemonic": "从真实实验和临床观察中得来的，反义 theoretical",
     "family": "experience(经验) / experiment(实验)",
     "colloc": "empirical evidence / ≈ observational",
-    "example": "",
-    "day": 1
+    "example": "Policy decisions should be grounded in solid empirical evidence.",
+    "day": 1,
+    "collocZh": "实证证据（近义：observational 观察性的）",
+    "exampleZh": "政策制定应当建立在扎实的实证证据之上。"
   },
   {
     "id": 38,
@@ -528,8 +602,10 @@
     "mnemonic": "成体系的研究方法总称",
     "family": "methodological(方法学的)",
     "colloc": "research methodology / ≈ approach",
-    "example": "",
-    "day": 1
+    "example": "A flawed research methodology can undermine the entire study's conclusions.",
+    "day": 1,
+    "collocZh": "研究方法论（近义：approach 方法）",
+    "exampleZh": "有缺陷的研究方法可能会削弱整项研究的结论。"
   },
   {
     "id": 39,
@@ -542,8 +618,10 @@
     "mnemonic": "经同领域专家再次审阅把关的期刊",
     "family": "peer pressure(同辈压力)",
     "colloc": "peer-reviewed journal",
-    "example": "",
-    "day": 1
+    "example": "Publishing in a peer-reviewed journal remains the gold standard in academia.",
+    "day": 1,
+    "collocZh": "同行评审期刊",
+    "exampleZh": "在同行评审期刊上发表论文仍然是学术界的金标准。"
   },
   {
     "id": 40,
@@ -556,8 +634,10 @@
     "mnemonic": "把复杂问题一层层拆解开的能力",
     "family": "analyse(分析) / analysis(分析)",
     "colloc": "analytical skills / ≈ logical",
-    "example": "",
-    "day": 1
+    "example": "Employers highly value graduates with strong analytical skills.",
+    "day": 1,
+    "collocZh": "分析能力（近义：logical 逻辑的）",
+    "exampleZh": "雇主高度看重具备扎实分析能力的毕业生。"
   },
   {
     "id": 41,
@@ -570,8 +650,10 @@
     "mnemonic": "雅思常考双义：批判性思维 / 极其关键的",
     "family": "criterion(标准) / crisis(危机)",
     "colloc": "critical thinking / ≈ crucial",
-    "example": "",
-    "day": 1
+    "example": "Higher education should prioritize critical thinking over memorizing facts.",
+    "day": 1,
+    "collocZh": "批判性思维（另义：crucial 至关重要的）",
+    "exampleZh": "高等教育应当将批判性思维置于死记硬背事实之上。"
   },
   {
     "id": 42,
@@ -584,8 +666,10 @@
     "mnemonic": "大脑处理和认识世界的能力",
     "family": "recognize(认出) / cognition(认知)",
     "colloc": "cognitive development / ≈ mental",
-    "example": "",
-    "day": 1
+    "example": "Early childhood nutrition plays a vital role in cognitive development.",
+    "day": 1,
+    "collocZh": "认知发展（近义：mental 心理/思维的）",
+    "exampleZh": "幼儿期营养在认知发展中起着至关重要的作用。"
   },
   {
     "id": 43,
@@ -598,8 +682,10 @@
     "mnemonic": "凭真才实学应得的成绩或价值",
     "family": "merit-based(择优的) / demerit(缺点)",
     "colloc": "academic merit / ≈ advantage",
-    "example": "",
-    "day": 1
+    "example": "Admissions should be based strictly on academic merit rather than wealth.",
+    "day": 1,
+    "collocZh": "学术成绩 / 优劣价值（近义：advantage）",
+    "exampleZh": "录取应当严格基于学术成绩而非家庭财富。"
   },
   {
     "id": 44,
@@ -612,8 +698,10 @@
     "mnemonic": "脱颖而出、与众不同的“特优等级”",
     "family": "distinct(明显的) / distinguish(区分)",
     "colloc": "graduate with distinction / ≈ difference",
-    "example": "",
-    "day": 1
+    "example": "Only the top ten percent of students graduate with distinction.",
+    "day": 1,
+    "collocZh": "以优异成绩毕业（另义：difference 区别）",
+    "exampleZh": "只有排名前 10% 的学生才能以优异成绩毕业。"
   },
   {
     "id": 45,
@@ -626,8 +714,10 @@
     "mnemonic": "和 medicine 同源→针对学业短板做“医治/补习”",
     "family": "remedy(补救办法) / medical(医学的)",
     "colloc": "remedial classes / extra support",
-    "example": "",
-    "day": 1
+    "example": "The school offers remedial classes for pupils struggling with mathematics.",
+    "day": 1,
+    "collocZh": "补习班 / 额外帮扶课程",
+    "exampleZh": "学校为数学有困难的学生提供补习课程。"
   },
   {
     "id": 46,
@@ -640,8 +730,10 @@
     "mnemonic": "政府坐在下面给你托底发钱资助",
     "family": "subsidize(补贴) / preside(主持)",
     "colloc": "government subsidy / ≈ funding",
-    "example": "",
-    "day": 1
+    "example": "Government subsidies help keep public university tuition affordable.",
+    "day": 1,
+    "collocZh": "政府补贴（近义：funding 资助）",
+    "exampleZh": "政府补贴有助于使公立大学的学费保持在可负担水平。"
   },
   {
     "id": 47,
@@ -654,8 +746,10 @@
     "mnemonic": "奖励学术优异者的资金，对比 bursary",
     "family": "scholarly(学术的)",
     "colloc": "merit-based scholarship",
-    "example": "",
-    "day": 1
+    "example": "She was awarded a merit-based scholarship to study in London.",
+    "day": 1,
+    "collocZh": "凭成绩颁发的奖学金",
+    "exampleZh": "她凭借优异成绩获得了赴伦敦留学的奖学金。"
   },
   {
     "id": 48,
@@ -668,8 +762,10 @@
     "mnemonic": "英式高校超高频词：按家庭经济困难发的助学金",
     "family": "reimburse(报销) / purse(钱包)",
     "colloc": "apply for a bursary / ≈ grant",
-    "example": "",
-    "day": 1
+    "example": "Low-income students can apply for an annual bursary to cover living costs.",
+    "day": 1,
+    "collocZh": "申请助学金（近义：grant 补助金）",
+    "exampleZh": "低收入学生可以申请年度助学金以支付生活费用。"
   },
   {
     "id": 49,
@@ -682,8 +778,10 @@
     "mnemonic": "双方不在同一水平线上→差距",
     "family": "parity(平等) / compare(比较)",
     "colloc": "educational disparity / ≈ gap, inequality",
-    "example": "",
-    "day": 1
+    "example": "Expanding broadband access can help narrow the urban-rural educational disparity.",
+    "day": 1,
+    "collocZh": "教育差距（近义：gap, inequality 不平等）",
+    "exampleZh": "扩大宽带覆盖有助于缩小城乡教育差距。"
   },
   {
     "id": 50,
@@ -696,8 +794,10 @@
     "mnemonic": "缺乏基本社会资源与机会的群体",
     "family": "privilege(特权) / privileged(享有特权的)",
     "colloc": "underprivileged students / ≈ disadvantaged",
-    "example": "",
-    "day": 1
+    "example": "Targeted mentoring programmes significantly boost outcomes for underprivileged students.",
+    "day": 1,
+    "collocZh": "贫困 / 弱势群体学生（近义：disadvantaged）",
+    "exampleZh": "有针对性的导师项目能显著提升弱势群体学生的学业表现。"
   },
   {
     "id": 51,
@@ -710,8 +810,10 @@
     "mnemonic": "能走进去拿到的→触手可及的",
     "family": "access(入口/获取) / exceed(超过)",
     "colloc": "accessible education / ≈ available",
-    "example": "",
-    "day": 1
+    "example": "Open online courses have made higher education more accessible worldwide.",
+    "day": 1,
+    "collocZh": "可及的 / 易获取的教育（近义：available）",
+    "exampleZh": "开放式在线课程让全球范围内的高等教育变得更易获取。"
   },
   {
     "id": 52,
@@ -724,8 +826,10 @@
     "mnemonic": "比 equal 更强调“按需分配的实质公平”",
     "family": "equity(公平) / equal(相等的) / adequate(充足的)",
     "colloc": "equitable access / ≈ fair",
-    "example": "",
-    "day": 1
+    "example": "Public schools aim to guarantee equitable access to quality teaching.",
+    "day": 1,
+    "collocZh": "公平的获取机会（近义：fair 公平的）",
+    "exampleZh": "公立学校致力于保障学生公平获得优质教学的机会。"
   },
   {
     "id": 53,
@@ -738,8 +842,10 @@
     "mnemonic": "用同一把尺子衡量所有考生",
     "family": "standardization(标准化)",
     "colloc": "standardized testing",
-    "example": "",
-    "day": 1
+    "example": "Critics argue that standardized testing narrows the school curriculum.",
+    "day": 1,
+    "collocZh": "标准化考试",
+    "exampleZh": "批评者认为标准化考试使学校课程变得狭窄。"
   },
   {
     "id": 54,
@@ -752,8 +858,10 @@
     "mnemonic": "让雇主信任你能力的学历/资格证",
     "family": "credible(可信的) / credit(信用)",
     "colloc": "academic credentials / ≈ qualifications",
-    "example": "",
-    "day": 1
+    "example": "Practical experience is often just as important as formal academic credentials.",
+    "day": 1,
+    "collocZh": "学历 / 学术资质（近义：qualifications）",
+    "exampleZh": "实践经验往往与正式学历同等重要。"
   },
   {
     "id": 55,
@@ -766,8 +874,10 @@
     "mnemonic": "写作谈大学教育价值必用词",
     "family": "employer(雇主) / unemployment(失业)",
     "colloc": "enhance employability / job prospects",
-    "example": "",
-    "day": 1
+    "example": "Internships during university greatly enhance graduates' employability.",
+    "day": 1,
+    "collocZh": "提升就业竞争力 / 就业前景",
+    "exampleZh": "大学期间的实习能极大提升毕业生的就业竞争力。"
   },
   {
     "id": 56,
@@ -780,8 +890,10 @@
     "mnemonic": "贯穿一生的持续学习",
     "family": "lifespan(寿命)",
     "colloc": "lifelong learning",
-    "example": "",
-    "day": 1
+    "example": "Rapid technological change makes lifelong learning a necessity for professionals.",
+    "day": 1,
+    "collocZh": "终身学习",
+    "exampleZh": "技术的飞速变革使终身学习成为专业人士的必需。"
   },
   {
     "id": 57,
@@ -794,8 +906,10 @@
     "mnemonic": "把纸质课程和教材转为数字形式",
     "family": "digitalization(数字化)",
     "colloc": "digitalize resources / ≈ digitize",
-    "example": "",
-    "day": 1
+    "example": "Most university libraries have digitalized their historical archives.",
+    "day": 1,
+    "collocZh": "将资源数字化（近义：digitize）",
+    "exampleZh": "大多数大学图书馆已经将历史档案资料数字化。"
   },
   {
     "id": 58,
@@ -808,8 +922,10 @@
     "mnemonic": "移到很远的地方→偏远地区/远程学习",
     "family": "promote(促进) / motion(运动)",
     "colloc": "remote learning / ≈ distant",
-    "example": "",
-    "day": 1
+    "example": "Remote learning offers flexibility but can reduce peer interaction.",
+    "day": 1,
+    "collocZh": "远程学习（近义：distant 遥远的）",
+    "exampleZh": "远程学习提供了灵活性，但可能会减少同伴互动。"
   },
   {
     "id": 59,
@@ -822,8 +938,10 @@
     "mnemonic": "把你的注意力从书本上拉走的东西",
     "family": "distract(分心) / attract(吸引) / extract(提取)",
     "colloc": "minimize distractions / ≈ interruption",
-    "example": "",
-    "day": 1
+    "example": "Turning off phone notifications helps minimize distractions while studying.",
+    "day": 1,
+    "collocZh": "减少干扰（近义：interruption 打断）",
+    "exampleZh": "关闭手机通知有助于在学习时最大限度减少干扰。"
   },
   {
     "id": 60,
@@ -836,7 +954,9 @@
     "mnemonic": "肩上压的担子超过承受极限",
     "family": "burden(负担) / burdensome(繁重的)",
     "colloc": "overburdened students / ≈ overloaded",
-    "example": "",
-    "day": 1
+    "example": "Overburdened students often suffer from sleep deprivation and anxiety.",
+    "day": 1,
+    "collocZh": "负担过重的学生（近义：overloaded）",
+    "exampleZh": "课业负担过重的学生常常面临睡眠不足和焦虑问题。"
   }
 ]
